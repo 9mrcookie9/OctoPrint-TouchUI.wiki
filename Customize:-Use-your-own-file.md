@@ -1,8 +1,8 @@
 With version 0.3.0 of TouchUI, you can add your own LESS variables, on this wiki you will find all the variables that are used and their default value.
 
-The philosofy is that we include your file after importing the main LESS file of TouchUI. You've total control and can even overwrite CSS selectors if needed.
+The philosophy is that we include your file after importing the main LESS file of TouchUI. You've total control and can even overwrite CSS selectors if needed.
 
-Even after upgrading TouchUI, your custom file will not be overwritten, all new updates are still applied, you might need to update obsolute or updated variables. If we change variables, then please see the Release Notes for the changes.
+Even after upgrading TouchUI, your custom file will not be overwritten, all new updates are still applied, you might need to update obsolete or updated variables. If we change variables, then please see the Release Notes for the changes.
 
 ---
 ## General styling
