@@ -1,5 +1,5 @@
 ## Global settings:  
-_Changing this settings will have impact on all users_
+_Changing this settings will have an impact on all users_
 
 1. **Display `TouchUI settings` when TouchUI is inactive.**  
 This option will display an icon on the normal interface of OctoPrint where you can access the `TouchUI Settings` defined below under 'User settings' (i.e. disable or enable TouchUI)
