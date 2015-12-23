@@ -1,5 +1,5 @@
 **General**
-* [Setup](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Configuration)
+* [Setup](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup)
 * [Configuration](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Configuration)
 
 
