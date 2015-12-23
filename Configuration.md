@@ -1,13 +1,13 @@
 ## Global settings:  
 _Changing this settings will have impact on all users_
 
-1. **Display `TouchUI settings` when TouchUI is inactive**  
+1. **Display `TouchUI settings` when TouchUI is inactive. (new in 0.2.0)**  
 This option will display an icon on the normal interface of OctoPrint where you can access the `TouchUI Settings` defined below under 'User settings' (i.e. disable or enable TouchUI)
 
-1. **Start TouchUI automatically onload based on resolution or touch device.**  
+1. **Start TouchUI automatically onload based on resolution or touch device (new in 0.2.0).**  
 TouchUI will automatically load itself when it has detected an device with a browser width smaller than 980 pixels or if you are browsing with a device that has the Touch API enabled. When this criteria hasn't met, TouchUI will remain inactive and the normal OctoPrint interface will load.
 
-1. **Enable customization**  
+1. **Enable customization. (new in 0.3.0)**  
 In v0.3.0 you're free to customize the layout of TouchUI, you can pick a new color with the colorpicker, but you can also include your own LESS file, where you can overwrite the variables used in the LESS files of TouchUI.
 
 ##User settings:
