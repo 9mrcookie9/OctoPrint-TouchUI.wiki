@@ -23,4 +23,4 @@ The virtual keyboard is automatically enabled for users that have enabled TouchU
 Disabled by default for everyone, however if you would like to hide the main icons when clicking on a tab and jumpt straight to the content. Then feel free to enable this!
 
 1. **Toggle fullscreen:**  
-This is an easy way to enable or disable the fullscreen mode of TouchUI. Might be very useful when you're using a touchscreen without a keyboard. Or if you would like to hide the navigation of the Anroid browser.
+This is an easy way to enable or disable the fullscreen mode of TouchUI. Might be very useful when you're using a touchscreen without a keyboard. Or if you would like to hide the navigation bar of the Anroid browser.
