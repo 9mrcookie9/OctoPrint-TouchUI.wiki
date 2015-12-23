@@ -1,6 +1,7 @@
 Welcome to the TouchUI wiki!
 
 ### Configuring TouchUI
+* [Setup](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Configuration)
 * [Configuration](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Configuration)
 
 
