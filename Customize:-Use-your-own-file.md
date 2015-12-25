@@ -32,7 +32,7 @@ _Another alternative of @main-color that is used for buttons inside the dropdown
 _This defines the main background color used inside the content of tabs_
 
 1. **@text-color**  
-``default: @lightcolor``  
+``default: @light-color``  
 _This defines the main text color used inside the content of tabs_
 
 ## Gutter properties
