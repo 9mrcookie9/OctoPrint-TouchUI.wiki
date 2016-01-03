@@ -152,7 +152,7 @@ _This defines the distance from the outer rim of the dropdown to start of conten
 ``default: contrast(@main-background, @dark-light-color, @light-dark-color, 50%)``
 
 1. **@input-text-color**  
-``default: @dark-color``
+``default: contrast(@input-background)``
 
 ## Addon's
 1. **@addon-background**  
