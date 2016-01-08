@@ -1,5 +1,3 @@
-__This will boot your Pi instantly to a browser without any other nonsense__
-
 1. [Make sure you boot to command line](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
 1. Make sure you're up-to-date with packages:
 
