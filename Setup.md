@@ -5,4 +5,4 @@ The Iceweasel browser give the best interaction with TouchUI and is therefor the
 _This will boot your Pi instantly to a browser without any other nonsense_
 
 1. [Boot to Desktop](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Desktop) (old method)  
-_This will boot your Pi to the Raspbian desktop and open Iceweasel from there into fullscreen mode_
+_This will boot your Pi to the Raspbian desktop and opens Iceweasel from there into fullscreen mode_
