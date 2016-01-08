@@ -1,4 +1,4 @@
-__This will boot your Pi to the Raspbian desktop and open Iceweasel from there into fullscreen mode__
+_This will boot your Pi to the Raspbian desktop and open Iceweasel from there into fullscreen mode_
 
   1. [Make sure you boot to Desktop](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
   1. Make sure you're up-to-date with packages:
