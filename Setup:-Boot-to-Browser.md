@@ -7,19 +7,19 @@ _This will boot your Pi instantly to a browser without any other nonsense_
    sudo apt-get update
    sudo apt-get upgrade
    ````
-1. Install X.org, iceweasel and stuff
+1. Install X.org, iceweasel and stuff:
 
    ````
    sudo apt-get install matchbox xinit x11-xserver-utils unclutter iceweasel
    ````
 
-1. Get the TouchUI boot files 
+1. Get the TouchUI boot files:
    ````
    wget -P /home/pi/ https://github.com/BillyBlaze/OctoPrint-TouchUI/archive/autostart.zip
    unzip -d /home/pi/ /home/pi/autostart.zip
    ````
 
-1. Copy autostart files
+1. Copy service file and register it as auto boot:
    ````
    sudo cp /home/pi/OctoPrint-TouchUI-autostart/touchui.init /etc/init.d/touchui
    sudo chmod +x /etc/init.d/touchui
@@ -27,6 +27,7 @@ _This will boot your Pi instantly to a browser without any other nonsense_
    ````
 
 1. Reboot
+  - You can also safely remove ``autostart.zip``. Do __not__ remove the directory ``~/OctoPrint-TouchUI-autostart`` and if you change the path of this directory then also update ``/etc/init.d/touchui`` with the new path.
 
 
 ### Command line
