@@ -27,7 +27,7 @@ _This will boot your Pi instantly to a browser without any other nonsense_
    ````
 
 1. Reboot
-  - You can also safely remove ``autostart.zip``. Do __not__ remove the directory ``~/OctoPrint-TouchUI-autostart`` and if you change the path of this directory then also update ``/etc/init.d/touchui`` with the new path.
+  - You can also safely remove ``autostart.zip``. Do __not__ remove the directory ``~/OctoPrint-TouchUI-autostart`` and if you change the path of this directory then update ``/home/pi/OctoPrint-TouchUI-autostart/touchui.init`` with the new path and redo step 5.
 
 
 ### Command line
