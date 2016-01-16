@@ -31,11 +31,14 @@ _This will boot your Pi instantly to a browser without any other nonsense_
 
 
 ### Command line
-  - Stop: `sudo service touchui stop`
-  - Start: `sudo service touchui start`
-  - Restart: `sudo service touchui restart`
+  - Stop TouchUI:  
+    `sudo service touchui stop`
+  - Start TouchUI:  
+    `sudo service touchui start`
+  - Restart TouchUI:  
+    `sudo service touchui restart`
 
 
 ### Troubleshooting:
 - __I get the error `User pi is not authorized to run xinit`__  
-  Run ``sudo dpkg-reconfigure x11-common`` and allow everybody to run xinit
+  Run ``sudo dpkg-reconfigure x11-common`` and allow Anybody to run xinit
