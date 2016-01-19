@@ -26,6 +26,8 @@ _This will boot your Pi instantly to a browser without any other nonsense_
    sudo update-rc.d touchui defaults
    ````
 
+1. Run ``sudo dpkg-reconfigure x11-common`` and allow Anybody to run xinit.
+
 1. Reboot
   - You can also safely remove ``autostart.zip``. Do __not__ remove the directory ``~/OctoPrint-TouchUI-autostart`` and if you change the path of this directory then edit the file ``/your/custom/path/touchui.init`` with the new path and redo step 5.
 
@@ -39,8 +41,3 @@ _This will boot your Pi instantly to a browser without any other nonsense_
     `sudo service touchui start`
   - Restart TouchUI:  
     `sudo service touchui restart`
-
-
-### Troubleshooting:
-- __I get the error `User pi is not authorized to run xinit`__  
-  Run ``sudo dpkg-reconfigure x11-common`` and allow Anybody to run xinit
