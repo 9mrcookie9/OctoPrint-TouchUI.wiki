@@ -1,0 +1,43 @@
+# Currently this only works on the develop branch
+- [Fresh install](#fresh-install) 
+- [Upgrade from Iceweasel](#upgrade-from-iceweasel)
+
+TODO: Add xinit script to autostart branch
+
+## Fresh install
+1. [Make sure you boot to the command line](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
+1. Make sure you're up-to-date with packages:
+
+   ````
+   sudo apt-get update
+   sudo apt-get upgrade
+   ````
+1. [Install the Minimal Kiosk Browser](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=40860)
+1. Install X.org and stuff:
+
+   ````
+   sudo apt-get install matchbox xinit x11-xserver-utils unclutter
+   ````
+
+1. Run ``sudo dpkg-reconfigure x11-common`` and allow Anybody to run xinit.
+
+1. Get the TouchUI boot files:
+   ````
+   wget -P /home/pi/ https://github.com/BillyBlaze/OctoPrint-TouchUI/archive/autostart.zip
+   unzip -d /home/pi/ /home/pi/autostart.zip
+   ````
+
+1. Copy service file and register it as auto boot:
+   ````
+   sudo cp /home/pi/OctoPrint-TouchUI-autostart/touchui.init /etc/init.d/touchui
+   sudo chmod +x /etc/init.d/touchui
+   sudo update-rc.d touchui defaults
+   ````
+
+1. Reboot
+  - You can also safely remove ``autostart.zip``. Do __not__ remove the directory ``~/OctoPrint-TouchUI-autostart`` and if you change the path of this directory then edit the file ``/your/custom/path/touchui.init`` with the new path and redo step 5.
+
+
+## Upgrade from Iceweasel
+1. [Install the Minimal Kiosk Browser](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=40860)
+1. TODO: Remove old autostart directory/service script and continue on with step 6 in Fresh install section
