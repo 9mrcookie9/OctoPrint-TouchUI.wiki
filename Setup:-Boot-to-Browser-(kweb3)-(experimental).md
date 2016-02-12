@@ -1,4 +1,6 @@
-# Currently this only works on the develop branch
+**kweb3 requires OctoPrint 1.2.9**  
+**Currently this only works on the develop branch of TouchUI (0.3.2)**
+
 - [Fresh install](#fresh-install) 
 - [Upgrade from Iceweasel](#upgrade-from-iceweasel)
 
