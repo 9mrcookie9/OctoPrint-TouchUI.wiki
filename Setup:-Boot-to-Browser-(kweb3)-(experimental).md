@@ -29,8 +29,9 @@ TODO: Add xinit script to autostart branch
 
 1. Copy service file and register it as auto boot:
    ````
-   sudo cp /home/pi/OctoPrint-TouchUI-autostart/touchui.init /etc/init.d/touchui
+   sudo cp ~/OctoPrint-TouchUI-autostart/touchui.init /etc/init.d/touchui
    sudo chmod +x /etc/init.d/touchui
+   sudo cp ~/OctoPrint-TouchUI-autostart/touchui.default /etc/default/touchui
    sudo update-rc.d touchui defaults
    ````
 
