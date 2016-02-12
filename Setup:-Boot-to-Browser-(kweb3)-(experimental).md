@@ -5,16 +5,6 @@
 #### Edit `/etc/defaults/touchui` after all the steps and change `start_iceweasel.xinit` into `start_kweb.xinit`
 
 
-## Upgrade from Iceweasel
-1. [Install the Minimal Kiosk Browser](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=40860)
-1. Remove the old autostart files:
-
-   ````
-   rm -rf ~/OctoPrint-TouchUI-autostart/
-   ````
-1. Continue on to [Fresh install](#fresh-install) and skip to step 6.
-
-
 ## Fresh install
 1. [Make sure you boot to the command line](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
 1. Make sure you're up-to-date with packages:
@@ -48,3 +38,13 @@
 
 1. Reboot
   - You can also safely remove ``autostart.zip``. Do __not__ remove the directory ``~/OctoPrint-TouchUI-autostart`` and if you change the path of this directory then edit the file ``/etc/default/touchui`` with the new path.
+
+
+## Upgrade from Iceweasel
+1. [Install the Minimal Kiosk Browser](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=40860)
+1. Remove the old autostart files:
+
+   ````
+   rm -rf ~/OctoPrint-TouchUI-autostart/
+   ````
+1. Continue on to [Fresh install](#fresh-install) and skip to step 6.
