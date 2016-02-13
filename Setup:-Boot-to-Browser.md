@@ -1,11 +1,7 @@
-**kweb3 requires OctoPrint 1.2.9**  
-**Currently this only works on the develop branch of TouchUI (0.3.2)**
+**kweb3 requires OctoPrint 1.2.9 and TouchUI 0.3.2, for older versions install [Iceweasel](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Iceweasel))**
 
 - [Fresh install](#fresh-install) 
 - [Upgrade from Iceweasel](#upgrade-from-iceweasel)
-
-#### Edit `/etc/defaults/touchui` after all the steps and change `start_iceweasel.xinit` into `start_kweb.xinit`
-
 
 ## Fresh install
 1. [Make sure you boot to the command line](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
