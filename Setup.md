@@ -1,5 +1,5 @@
 ## Touchscreen Setup
-The Iceweasel browser give the best interaction with TouchUI and is therefor the recommended browser. Both methods are tested on a Rapsberry Pi 1 and 2.
+The kweb3 browser gives the best interaction with TouchUI and is therefor the recommended browser. Both methods are tested on a Rapsberry Pi 1 and 2.
 
 ### Install methods:
 1. [Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser) (quickest + best performance)  
