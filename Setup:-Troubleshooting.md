@@ -43,3 +43,7 @@ X.org still thinks your HDMI (or analog) port is the main output for your displa
     ````
     Option "InvertY" "true"
     ````
+
+# Webcam image not working
+1. Download and install the plugin [SnapStream](http://plugins.octoprint.org/plugins/snapstream/) (also available in the plugin manager)
+1. Configurate the settings (remember do not link the MJPEG file but to a static JPEG, the plugin will reload the image rather then streaming)
