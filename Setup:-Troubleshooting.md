@@ -20,7 +20,7 @@ X.org still thinks your HDMI (or analog) port is the main output for your displa
 1. Stop TouchUI with ``sudo service touchui stop``
 2. Run ``curl -sLS https://apt.adafruit.com/add | sudo bash``
 3. Run ``sudo apt-get install -y xinput-calibrator``
-4. Run ``FRAMEBUFFER=/dev/fb1 startx & DISPLAY=:0.0 xinput_calibrator``
+4. Run ``FRAMEBUFFER=/dev/fb1 & DISPLAY=:0.0 xinput_calibrator``
 5. Follow the calibration steps
 6. After you completed step 6, pay attention to your command line, because it will show a wall of text with at the bottom instructions, please copy ``Section`` until ``Endsection`` and follow step 7
 7. Run ``sudo nano /etc/X11/xorg.conf.d/99-calibration.conf`` and replace the file with the copied ``Section`` code from step 6.
