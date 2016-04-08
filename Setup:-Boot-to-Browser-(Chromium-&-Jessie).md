@@ -10,6 +10,7 @@
 1. Make sure you're up-to-date with packages:
 
    ````
+   sudo apt-mark hold raspberrypi-bootloader
    sudo apt-get update
    sudo apt-get upgrade
    ````
