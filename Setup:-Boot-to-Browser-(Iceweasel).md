@@ -4,6 +4,7 @@ _This will boot your Pi instantly to a browser without any other nonsense_
 1. Make sure you're up-to-date with packages:
 
    ````
+   sudo apt-mark hold raspberrypi-bootloader
    sudo apt-get update
    sudo apt-get upgrade
    ````
