@@ -8,9 +8,11 @@
 1. Make sure you're up-to-date with packages:
 
    ````
+   sudo apt-mark hold raspberrypi-bootloader
    sudo apt-get update
    sudo apt-get upgrade
    ````
+
 1. [Install the Minimal Kiosk Browser](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=40860)
 1. Install X.org and stuff:
 
