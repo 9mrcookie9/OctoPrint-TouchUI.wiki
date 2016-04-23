@@ -1,7 +1,8 @@
 # Boots to Blackscreen
 X.org still thinks your HDMI (or analog) port is the main output for your display. So we need tell it to output the display to your new touchscreen:
 
-1. Run ``sudo nano /etc/X11/xorg.conf.d/99-fbdev.conf``
+1. Run ``sudo nano /etc/X11/xorg.conf.d/99-fbdev.conf``  
+   _if file/path does not exist then create it_
 1. Paste the following code:
 
     ```
