@@ -6,6 +6,7 @@ The kweb3 browser gives the best interaction with TouchUI and is therefor the re
    [Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Chromium-&-Jessie)) (quickest + best performance)  
 1. Debian Wheezy:  
    [Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Wheezy-&-KWEB)) (quickest + best performance) 
+
 _This will boot your Pi instantly to a browser without any other nonsense_
 
 
