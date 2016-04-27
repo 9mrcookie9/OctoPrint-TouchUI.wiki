@@ -1,4 +1,4 @@
-# This a guide for Jessie
+# This a guide for Debian Jessie
 
 - [Fresh install](#fresh-install) 
 - [Upgrade from Iceweasel](#upgrade-from-iceweasel)
