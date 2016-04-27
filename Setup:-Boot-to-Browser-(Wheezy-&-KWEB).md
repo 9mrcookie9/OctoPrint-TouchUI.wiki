@@ -1,3 +1,5 @@
+# This is a guide for Debian Wheezy
+
 **kweb3 requires OctoPrint 1.2.9 and TouchUI 0.3.2, for older versions install [Iceweasel](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Iceweasel))**
 
 - [Fresh install](#fresh-install) 
@@ -13,7 +15,13 @@
    sudo apt-get upgrade
    ````
 
-1. [Install the Minimal Kiosk Browser](https://www.raspberrypi.org/forums/viewtopic.php?f=66&t=40860)
+1. Install the Minimal Kiosk Browser
+   ````
+   wget -P /home/pi/ http://steinerdatenbank.de/software/kweb-1.6.8.tar.gz
+   tar -xzf /home/pi/kweb-1.6.8.tar.gz
+   cd /home/pi/kweb-1.6.8
+   ./debinstall
+   ````
 1. Install X.org and stuff:
 
    ````
