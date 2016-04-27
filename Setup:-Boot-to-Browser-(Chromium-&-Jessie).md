@@ -1,6 +1,4 @@
-# Work In Progress
-
-### ONLY FOLLOW THIS STEPS WITH RASPBIAN JESSIE!
+# This a guide for Jessie
 
 - [Fresh install](#fresh-install) 
 - [Upgrade from Iceweasel](#upgrade-from-iceweasel)
