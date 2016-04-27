@@ -12,7 +12,7 @@
    sudo apt-get update
    sudo apt-get upgrade
    ````
-1. [Install Chromium 48](https://www.raspberrypi.org/forums/viewtopic.php?t=121195)
+1. [Install Chromium](https://www.raspberrypi.org/forums/viewtopic.php?t=121195)
 1. Install X.org and stuff:
 
    ````
