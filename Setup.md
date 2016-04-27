@@ -2,9 +2,13 @@
 The kweb3 browser gives the best interaction with TouchUI and is therefor the recommended browser. Both methods are tested on a Rapsberry Pi 1, 2 and 3.
 
 ### Install methods:
-1. Debian Jessie: [Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Chromium-&-Jessie)) (quickest + best performance)  
-1. Debian Wheezy: [Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Wheezy-&-KWEB)) (quickest + best performance) 
+1. Debian Jessie:  
+   [Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Chromium-&-Jessie)) (quickest + best performance)  
+1. Debian Wheezy:  
+   [Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Wheezy-&-KWEB)) (quickest + best performance) 
 _This will boot your Pi instantly to a browser without any other nonsense_
 
+
+### Old methods
 1. [Boot to Desktop](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Desktop) (old method)  
 _This will boot your Pi to the Raspbian desktop and opens Iceweasel from there into fullscreen mode_
