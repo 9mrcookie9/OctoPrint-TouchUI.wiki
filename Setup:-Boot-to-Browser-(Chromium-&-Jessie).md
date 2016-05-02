@@ -37,7 +37,7 @@
 
 1. Edit defaults file and change ``start_kweb.xinit`` into ``start_chromium.xinit``
    ````
-   sudo nano /etc/defaults/touchui
+   sudo nano /etc/default/touchui
    ````
 
 1. Reboot
