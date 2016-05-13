@@ -1,4 +1,7 @@
-## This is a guide for Jessie Light or OctoPi (0.13 and higher)
+#### This is a guide for Jessie Light or OctoPi (0.13 and higher)
+Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Jessie-Full)) for Jessie Full.
+
+-------
 
 1. Make sure all packages are up-to-date:
     ````
