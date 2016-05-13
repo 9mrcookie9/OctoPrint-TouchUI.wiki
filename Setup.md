@@ -7,8 +7,6 @@ The chromium browser gives the best interaction with TouchUI and is therefor the
 1. Debian Jessie:  
    [Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Jessie-Full)) (quickest + best performance) 
 
-_This will boot your Pi instantly to a browser without any other nonsense_
-
 
 ### Old methods
 1. Debian Wheezy:  
