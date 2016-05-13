@@ -11,9 +11,9 @@ _This will boot your Pi instantly to a browser without any other nonsense_
 
 
 ### Old methods
-1. Debian Jessie:  
+1. Debian Wheezy:  
    [Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/X:-Setup:-Boot-to-Browser-(Wheezy-&-KWEB)) (quickest + best performance) 
 
-1. Boot to Desktop:  
+1. Debian Wheezy:  
    [Boot to Desktop](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Desktop) (old method)  
    _This will boot your Pi to the Raspbian desktop and opens Iceweasel from there into fullscreen mode_
