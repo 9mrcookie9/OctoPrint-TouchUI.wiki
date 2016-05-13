@@ -1,5 +1,5 @@
 ## Touchscreen Setup
-The chromium browser gives the best interaction with TouchUI and is therefor the recommended browser. Both methods are tested on a Rapsberry Pi 1, 2 and 3.
+The chromium browser gives the best interaction with TouchUI and is therefor the recommended browser. Both methods are tested on a Rapsberry Pi 2 and 3.
 
 ### Install methods:
 1. OctoPi or Debian Jessie Light:  
