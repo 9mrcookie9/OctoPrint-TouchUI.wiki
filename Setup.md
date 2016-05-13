@@ -13,5 +13,5 @@ The chromium browser gives the best interaction with TouchUI and is therefor the
    [Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/X:-Setup:-Boot-to-Browser-(Wheezy-&-KWEB)) (quickest + best performance) 
 
 1. Debian Wheezy:  
-   [Boot to Desktop](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Desktop) (old method)  
+   [Boot to Desktop](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/X:-Setup:-Boot-to-Desktop) (old method)  
    _This will boot your Pi to the Raspbian desktop and opens Iceweasel from there into fullscreen mode_
