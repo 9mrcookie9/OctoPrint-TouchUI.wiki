@@ -1,4 +1,4 @@
-# This is a guide for the full Debian Jessie (WIP: Jessie Light)
+# This is a guide for the full Debian Jessie (Jessie Light is not supported yet!)
 
 - [Fresh install](#fresh-install) 
 - [Upgrade from Iceweasel](#upgrade-from-iceweasel)
