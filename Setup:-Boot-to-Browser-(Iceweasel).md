@@ -1,3 +1,5 @@
+# DEPRECATED
+
 _This will boot your Pi instantly to a browser without any other nonsense_
 
 1. [Make sure you boot to command line](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
