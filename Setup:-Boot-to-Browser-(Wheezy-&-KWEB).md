@@ -1,3 +1,4 @@
+# DEPRECATED
 # This is a guide for Debian Wheezy
 
 **kweb3 requires OctoPrint 1.2.9 and TouchUI 0.3.2, for older versions install [Iceweasel](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Iceweasel))**
