@@ -1,4 +1,7 @@
-# This is a guide for the full Debian Jessie (Jessie Light is not supported yet!)
+#### This is a guide for Debian Jessie
+Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(OctoPi-or-Jessie-Light)) for OctoPi or Jessie Light.
+
+-------
 
 - [Fresh install](#fresh-install) 
 - [Upgrade from Iceweasel](#upgrade-from-iceweasel)
@@ -46,7 +49,7 @@
     - [Webcam image not working](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Troubleshooting#webcam-image-not-working)
 
 ## Upgrade from Iceweasel / KWEB
-1. [Install Chromium 48](https://www.raspberrypi.org/forums/viewtopic.php?t=121195)
+1. [Install Chromium](https://www.raspberrypi.org/forums/viewtopic.php?t=121195)
 1. Remove the old autostart files:
 
    ````
