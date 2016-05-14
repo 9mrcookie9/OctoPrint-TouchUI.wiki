@@ -17,13 +17,12 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
 
 1. (Re-) Install your touchscreen driver.
 
-1. Register your touchscreen to X11:
+1. Register your touchscreen to X11 by creating a new config:
     ````
     sudo nano /usr/share/X11/xorg.conf.d/99-fbdev.conf
     ````
 
-    __and paste this__
-
+    Paste the following code:
     ````
     Section "Device"
       Identifier "touchscreen"
@@ -31,6 +30,8 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
       Option "fbdev" "/dev/fb1"
     EndSection
     ````
+
+   Save and exit (`CTR-O`, `enter` and `CTR-X`)
 
 1. Run ``sudo dpkg-reconfigure x11-common`` and allow Anybody to run xinit.
 
