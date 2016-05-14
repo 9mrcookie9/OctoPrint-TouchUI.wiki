@@ -15,6 +15,8 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
     sudo apt-get install --no-install-recommends xinit xserver-xorg xserver-xorg-video-fbdev matchbox x11-xserver-utils unclutter
     ````
 
+1. (Re-) Install your touchscreen driver.
+
 1. Register your touchscreen to X11:
     ````
     sudo nano /usr/share/X11/xorg.conf.d/99-fbdev.conf
