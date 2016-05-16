@@ -45,7 +45,7 @@
    sudo update-rc.d touchui defaults
    ````
 
-1. Run ``sudo nano /etc/defaults/touchui``  and change `start_chromium.xinit` into `start_iceweasel.xinit`
+1. Run ``sudo nano /etc/defaults/touchui``  and change `start_chromium.xinit` into `start_kweb.xinit`
 
 1. Reboot
   - You can also safely remove ``autostart.zip``. Do __not__ remove the directory ``~/OctoPrint-TouchUI-autostart`` and if you change the path of this directory then edit the file ``/etc/default/touchui`` with the new path.
