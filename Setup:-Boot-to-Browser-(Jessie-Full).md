@@ -22,7 +22,11 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
    sudo apt-get install matchbox xinit x11-xserver-utils unclutter
    ````
 
-1. Run ``sudo dpkg-reconfigure x11-common`` and allow Anybody to run xinit.
+1. Allow X11 to run as anybody by running the following command:
+
+   ````
+   sudo sed -i 's/allowed_users=console/allowed_users=anybody/' /etc/X11/Xwrapper.config
+   ````
 
 1. Get the TouchUI boot files:
    ````
