@@ -1,7 +1,10 @@
 #### This is a guide for Jessie Light or OctoPi (0.13 and higher)
 Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Jessie-Full)) for Jessie Full.
 
+_If you're using OctoPi and the LCD-show drivers make sure you installed LCD-show-151102.tar.gz driver._
+
 -------
+1. Make sure you've [expanded your file system](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
 
 1. Make sure all packages are up-to-date:
     ````
@@ -14,8 +17,6 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
     ````
     sudo apt-get install --no-install-recommends xinit xserver-xorg xserver-xorg-video-fbdev matchbox x11-xserver-utils unclutter
     ````
-
-1. (Re-) Install your touchscreen driver.
 
 1. Register your touchscreen to X11 by creating a new config:
     ````
@@ -33,7 +34,11 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
 
    Save and exit (`CTR-O`, `enter` and `CTR-X`)
 
-1. Run ``sudo dpkg-reconfigure x11-common`` and allow Anybody to run xinit.
+1. Allow X11 to run as anybody by running the following command:
+
+   ````
+   sudo sed -i 's/allowed_users=console/allowed_users=anybody/' /etc/X11/Xwrapper.config
+   ````
 
 1. Get the TouchUI boot files:
    ````
