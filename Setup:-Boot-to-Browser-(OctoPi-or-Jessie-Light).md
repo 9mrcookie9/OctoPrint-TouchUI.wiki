@@ -8,7 +8,9 @@ _If you're using OctoPi and the LCD-show drivers make sure you installed LCD-sho
 
 1. Make sure all packages are up-to-date:
     ````
+    sudo apt-mark hold raspberrypi-bootloader
     sudo apt-get update
+    sudo apt-get upgrade
     ````
 
 1. [Install Chromium](https://www.raspberrypi.org/forums/viewtopic.php?t=121195)
