@@ -8,9 +8,7 @@ _If you're using OctoPi and the LCD-show drivers make sure you installed LCD-sho
 
 1. Make sure all packages are up-to-date:
     ````
-    sudo apt-mark hold raspberrypi-bootloader
     sudo apt-get update
-    sudo apt-get upgrade
     ````
 
 1. [Install Chromium](https://www.raspberrypi.org/forums/viewtopic.php?t=121195)
@@ -25,14 +23,26 @@ _If you're using OctoPi and the LCD-show drivers make sure you installed LCD-sho
     sudo nano /usr/share/X11/xorg.conf.d/99-fbdev.conf
     ````
 
-    Paste the following code:
-    ````
-    Section "Device"
-      Identifier "touchscreen"
-      Driver "fbdev"
-      Option "fbdev" "/dev/fb1"
-    EndSection
-    ````
+    - If your touchscreen is connected with HDMI, paste the following code:  
+      __Use this if you're using the Official Pi Touchscreen__
+
+       ````
+       Section "Device"
+         Identifier "touchscreen"
+         Driver "fbdev"
+         Option "fbdev" "/dev/fb0"
+       EndSection
+       ````
+
+    - If your touchscreen is connected with SPI, paste the following code:
+
+       ````
+       Section "Device"
+         Identifier "touchscreen"
+         Driver "fbdev"
+         Option "fbdev" "/dev/fb1"
+       EndSection
+       ````
 
    Save and exit (`CTR-O`, `enter` and `CTR-X`)
 
