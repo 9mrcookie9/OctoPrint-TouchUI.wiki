@@ -11,9 +11,7 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
 1. Make sure you're up-to-date with packages:
 
    ````
-   sudo apt-mark hold raspberrypi-bootloader
    sudo apt-get update
-   sudo apt-get upgrade
    ````
 1. [Install Chromium](https://www.raspberrypi.org/forums/viewtopic.php?t=121195)
 1. Install X.org and stuff:
