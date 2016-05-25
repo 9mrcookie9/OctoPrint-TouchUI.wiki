@@ -1,10 +1,10 @@
 #### This is a guide for Jessie Light or OctoPi (0.13 and higher)
 Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Jessie-Full)) for Jessie Full.
 
-_If you're using OctoPi and the LCD-show drivers make sure you installed LCD-show-151102.tar.gz driver._
-
 -------
 1. Make sure you've [expanded your file system](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
+
+1. Make sure you've your touchscreen working by installing the required drivers.
 
 1. Make sure all packages are up-to-date:
     ````
@@ -15,8 +15,9 @@ _If you're using OctoPi and the LCD-show drivers make sure you installed LCD-sho
 
 1. Install all required modules:
     ````
-    sudo apt-get install --no-install-recommends xinit xserver-xorg xserver-xorg-video-fbdev matchbox x11-xserver-utils unclutter
+    sudo apt-get install --no-install-recommends xinit xserver-xorg xserver-xorg-video-fbdev x11-xserver-utils matchbox unclutter
     ````
+  
 
 1. Register your touchscreen to X11 by creating a new config:
     ````
@@ -24,7 +25,7 @@ _If you're using OctoPi and the LCD-show drivers make sure you installed LCD-sho
     ````
 
     - If your touchscreen is connected with HDMI, paste the following code:  
-      __Use this if you're using the Official Pi Touchscreen__
+      _Use this if you're using the Official Pi Touchscreen_
 
        ````
        Section "Device"
@@ -34,7 +35,7 @@ _If you're using OctoPi and the LCD-show drivers make sure you installed LCD-sho
        EndSection
        ````
 
-    - If your touchscreen is connected with SPI, paste the following code:
+    - Otherwise, paste the following code:
 
        ````
        Section "Device"
