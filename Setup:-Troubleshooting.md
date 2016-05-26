@@ -48,6 +48,6 @@ X.org still thinks your HDMI (or analog) port is the main output for your displa
 1. Download and install the plugin [SnapStream](http://plugins.octoprint.org/plugins/snapstream/) (also available in the plugin manager)
 1. Configurate the settings (remember do not link the MJPEG file but to a static JPEG, the plugin will reload the image rather then streaming)
 
-    _Your valid URL should be http://192.168.1.250:8080/?action=snapshot for your setup._
+    _Your valid URL should be http://pi-ip-adrress:8080/?action=snapshot for your setup._
 
-    _If this URL works in the browser then replace /webcam/?action=snapshot with http://192.168.1.250:8080/?action=snapshot in SnapStream config and save it._
+    _If this URL works in the browser then replace /webcam/?action=snapshot with http://pi-ip-adrress:8080/?action=snapshot in SnapStream config and save it._
