@@ -1,23 +1,32 @@
-# Boots to Blackscreen
-X.org still thinks your HDMI (or analog) port is the main output for your display. So we need tell it to output the display to your new touchscreen:
+#Troubleshooting for TouchUI and Touchscreens
+
+## Whitescreen
+This indicates your driver is not working, please consult your touchscreen maker for installation instructions.
+
+## Boots to Blackscreen
+X11 is using the wrong framebuffer for displaying TouchUI.
 
 1. Run ``sudo nano /etc/X11/xorg.conf.d/99-fbdev.conf``  
    _if file/path does not exist then create it_
-1. Paste the following code:
+
+1. Find the following code:  
 
     ```
     Section "Device"  
-      Identifier "myfb"
+      Identifier "touchscreen"
       Driver "fbdev"
       Option "fbdev" "/dev/fb1"
     EndSection
     ```
+   _if not found, paste the code into the file_  
+   _if found, replace ``/dev/fb1`` into ``/dev/fb0`` or ``/dev/fb0`` into ``/dev/fb1``_
+
 1. Save & Exit (CTR-O, ENTER, CTR-X)
 1. Run  ``sudo chmod +x /etc/X11/xorg.conf.d/99-fbdev.conf``
 1. Reboot
 
 
-# Calibration
+## Calibration
 1. Stop TouchUI with ``sudo service touchui stop``
 2. Run ``curl -sLS https://apt.adafruit.com/add | sudo bash``
 3. Run ``sudo apt-get install -y xinput-calibrator``
@@ -29,7 +38,7 @@ X.org still thinks your HDMI (or analog) port is the main output for your displa
 9. Reboot
 
 
-# Inverted touch Y/X axis
+## Inverted touch Y/X axis
 1. Make sure you followed the [Calibration](#calibration) part first!
 2. Edit the calibration file you made ``sudo nano /etc/X11/xorg.conf.d/99-calibration.conf``
 3. Add the following line before the ``EndSection`` that you copied from the calibration:
@@ -44,10 +53,11 @@ X.org still thinks your HDMI (or analog) port is the main output for your displa
     Option "InvertY" "true"
     ````
 
-# Webcam image not working
+## Webcam image not working
 1. Download and install the plugin [SnapStream](http://plugins.octoprint.org/plugins/snapstream/) (also available in the plugin manager)
-1. Configurate the settings (remember do not link the MJPEG file but to a static JPEG, the plugin will reload the image rather then streaming)
+1. Configurate the settings:
+   1. Open a browser and type ``http://pi-ip-adrress:8080/?action=snapshot``.  
+      If this works, then replace ``/webcam/?action=snapshot`` with ``/?action=snapshot`` and save
 
-    _Your valid URL should be http://pi-ip-adrress:8080/?action=snapshot for your setup._
-
-    _If this URL works in the browser then replace /webcam/?action=snapshot with http://pi-ip-adrress:8080/?action=snapshot in SnapStream config and save it._
+   1. If that didn't work, then try ``http://pi-ip-adrress:8080/webcam/?action=snapshot``  
+      In that case, SnapStream should work straight out of the box
