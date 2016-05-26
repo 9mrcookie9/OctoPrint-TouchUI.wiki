@@ -1,5 +1,3 @@
-#Troubleshooting for TouchUI and Touchscreens
-
 ## Whitescreen
 This indicates your driver is not working, please consult your touchscreen maker for installation instructions.
 
