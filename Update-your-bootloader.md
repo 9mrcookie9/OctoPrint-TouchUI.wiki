@@ -17,4 +17,4 @@
    sudo service touchui restart
    ````
 
-*If you made changes in the files and you cannot pull. Then reset the files with `git reset --hard` **but you will lose your changes.**
+*If you made changes in the files and you cannot pull. Then reset the files with `git reset --hard` You will lose your changes.
