@@ -53,17 +53,18 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
    sudo sed -i 's/allowed_users=console/allowed_users=anybody/' /etc/X11/Xwrapper.config
    ````
 
-1. Get the TouchUI boot files:
-   ````
-   git clone https://github.com/BillyBlaze/OctoPrint-TouchUI-autostart.git ~/TouchUI-autostart/
-   ````
-
-1. Copy service file and register it as auto boot:
-   ````
-   sudo cp ~/TouchUI-autostart/touchui.init /etc/init.d/touchui
-   sudo chmod +x /etc/init.d/touchui
-   sudo cp ~/TouchUI-autostart/touchui.default /etc/default/touchui
-   sudo update-rc.d touchui defaults
+1. Get the TouchUI boot files:		 1. Get the TouchUI boot files:
+   ````		    ````
+   wget -P /home/pi/ https://github.com/BillyBlaze/OctoPrint-TouchUI/archive/autostart.zip		+   git clone https://github.com/BillyBlaze/OctoPrint-TouchUI-autostart.git ~/TouchUI-autostart/
+   unzip -d /home/pi/ /home/pi/autostart.zip		
+   ````		    ````
+ 		 
+1. Copy service file and register it as auto boot:		 1. Copy service file and register it as auto boot:
+   ````		    ````
+   sudo cp ~/OctoPrint-TouchUI-autostart/touchui.init /etc/init.d/touchui		+   sudo cp ~/TouchUI-autostart/touchui.init /etc/init.d/touchui
+   sudo chmod +x /etc/init.d/touchui		    sudo chmod +x /etc/init.d/touchui
+   sudo cp ~/OctoPrint-TouchUI-autostart/touchui.default /etc/default/touchui		+   sudo cp ~/TouchUI-autostart/touchui.default /etc/default/touchui
+   sudo update-rc.d touchui defaults		    sudo update-rc.d touchui defaults
    ````
 
 1. Reboot
