@@ -8,6 +8,11 @@ The chromium browser gives the best interaction with TouchUI and is therefor the
    [Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Jessie-Full)) (quickest + best performance) 
 
 
+### Bootloader
+1. [Updating your bootloader to newer version](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Update-your-bootloader) 
+1. [Upgrade to the new bootloader from legacy](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Install-bootloader-from-legacy)
+
+
 ### Old methods
 1. Debian Wheezy:  
    [Boot to Browser](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/X:-Setup:-Boot-to-Browser-(Wheezy-&-KWEB)) (quickest + best performance) 
