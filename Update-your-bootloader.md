@@ -1,5 +1,3 @@
-# WIP
-
 1. Goto your TouchUI startup folder:
 
    ````
