@@ -33,22 +33,19 @@
 
 1. Get the TouchUI boot files:
    ````
-   wget -P /home/pi/ https://github.com/BillyBlaze/OctoPrint-TouchUI/archive/autostart.zip
-   unzip -d /home/pi/ /home/pi/autostart.zip
+   git clone https://github.com/BillyBlaze/OctoPrint-TouchUI-autostart.git ~/TouchUI-autostart/	& cd ~/TouchUI-autostart/ & git checkout legacy	
    ````
 
 1. Copy service file and register it as auto boot:
    ````
-   sudo cp ~/OctoPrint-TouchUI-autostart/touchui.init /etc/init.d/touchui
+   sudo cp ~/TouchUI-autostart/touchui.init /etc/init.d/touchui
    sudo chmod +x /etc/init.d/touchui
-   sudo cp ~/OctoPrint-TouchUI-autostart/touchui.default /etc/default/touchui
+   sudo cp ~/TouchUI-autostart/touchui.default /etc/default/touchui
    sudo update-rc.d touchui defaults
    ````
 
-1. Run ``sudo nano /etc/defaults/touchui``  and change `start_chromium.xinit` into `start_kweb.xinit`
-
 1. Reboot
-  - You can also safely remove ``autostart.zip``. Do __not__ remove the directory ``~/OctoPrint-TouchUI-autostart`` and if you change the path of this directory then edit the file ``/etc/default/touchui`` with the new path.
+  - Do __not__ remove the directory ``~/OctoPrint-TouchUI-autostart`` and if you change the path of this directory then edit the file ``/etc/default/touchui`` with the new path.
   - If you would like to stream your webcam to a touchscreen, then we recommend installing the SnapStream plugin from OctoPrints repository. (Lower CPU usage)
     
   - Troubleshooting:
