@@ -31,21 +31,19 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
 
 1. Get the TouchUI boot files:
    ````
-   wget -P /home/pi/ https://github.com/BillyBlaze/OctoPrint-TouchUI/archive/autostart.zip
-   unzip -d /home/pi/ /home/pi/autostart.zip		
+   git clone https://github.com/BillyBlaze/OctoPrint-TouchUI-autostart.git ~/TouchUI-autostart/		
    ````
  		 
-1. Copy service file and register it as auto boot:		 1. Copy service file and register it as auto boot:
+1. Copy service file and register it as auto boot:
    ````
-   sudo cp ~/OctoPrint-TouchUI-autostart/touchui.init /etc/init.d/touchui
+   sudo cp ~/TouchUI-autostart/touchui.init /etc/init.d/touchui
    sudo chmod +x /etc/init.d/touchui
-   sudo cp ~/OctoPrint-TouchUI-autostart/touchui.default /etc/default/touchui
+   sudo cp ~/TouchUI-autostart/touchui.default /etc/default/touchui
    sudo update-rc.d touchui defaults
    ````
 
 1. Reboot
   - Do __not__ remove the directory ``~/TouchUI-autostart`` and if you change the path of this directory then edit the file ``/etc/default/touchui`` with the new path.
-  - Don't forget to turn on __Touchscreen mode__ in the TouchUI Setting dialog to enhance performance.
     
   - Troubleshooting:
     - [Boots to Blackscreen](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Troubleshooting#boots-to-blackscreen)
