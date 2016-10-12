@@ -13,11 +13,10 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
    ````
    sudo apt-get update
    ````
-1. [Install Chromium](https://www.raspberrypi.org/forums/viewtopic.php?t=121195)
 1. Install X.org and stuff:
 
    ````
-   sudo apt-get install matchbox xinit x11-xserver-utils unclutter
+   sudo apt-get install matchbox xinit x11-xserver-utils unclutter chromium-browser
    ````
 
 1. Allow X11 to run as anybody by running the following command:
@@ -39,6 +38,21 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
    sudo update-rc.d touchui defaults
    ````
 
+1. Test if your kernel can run Chromium by running the following command:  
+   ````
+   chromium-browser
+   ````
+
+   - If you get the following error, you need to upgrade your kernel to the latest version, [follow these extra steps](#upgrading-kernel).
+      ````
+      /usr/lib/chromium-browser/chromium-browser: symbol lookup error: /usr/lib/chromium-browser/chromium-browser: undefined symbol: mmal_vc_init_fd
+      ````
+
+   - If you get the following error, you can proceed to step 8:  
+      ````
+      [..] Gtk: cannot open display:
+      ````
+
 1. Reboot
   - Do __not__ remove the directory ``~/TouchUI-autostart`` and if you change the path of this directory then edit the file ``/etc/default/touchui`` with the new path.
     
@@ -56,3 +70,22 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
    rm -rf ~/OctoPrint-TouchUI-autostart/
    ````
 1. Continue on to [Fresh install](#fresh-install) and skip to step 6.
+
+-------
+## Upgrading your kernel:
+
+1. Run:  
+   ```
+   sudo apt-get upgrade
+   sudo apt-get install rpi-update
+   ```
+
+2. Run:  
+   ```
+   sudo rpi-update
+   ```
+
+3. Reboot:  
+   ```
+   sudo reboot
+   ```
