@@ -1,4 +1,4 @@
-#### This is a guide for Jessie Light or OctoPi (0.13 and higher)
+#### This is a guide for Jessie Lite or OctoPi (0.13 and higher)
 Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Jessie-Full)) for Jessie Full.
 
 -------
@@ -11,13 +11,10 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
     sudo apt-get update
     ````
 
-1. [Install Chromium](https://www.raspberrypi.org/forums/viewtopic.php?t=121195)
-
-1. Install all required modules:
+1. Install all required packages:
     ````
-    sudo apt-get install --no-install-recommends xinit xserver-xorg xserver-xorg-video-fbdev x11-xserver-utils matchbox unclutter
+    sudo apt-get install --no-install-recommends xinit xserver-xorg xserver-xorg-video-fbdev x11-xserver-utils matchbox unclutter chromium-browser
     ````
-  
 
 1. Register your touchscreen to X11 by creating a new config:
     ````
@@ -66,6 +63,21 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
    sudo update-rc.d touchui defaults
    ````
 
+1. Test if your kernel can run Chromium by running the following command:  
+   ````
+   chromium-browser
+   ````
+
+   - If you get the following error, you need to upgrade your kernel to the latest version, [follow these extra steps](#upgrading-kernel).
+      ````
+      /usr/lib/chromium-browser/chromium-browser: symbol lookup error: /usr/lib/chromium-browser/chromium-browser: undefined symbol: mmal_vc_init_fd
+      ````
+
+   - If you get the following error, you can proceed to step 10:  
+      ````
+      [..] Gtk: cannot open display:
+      ````
+
 1. Reboot
   - Do __not__ remove the directory ``~/TouchUI-autostart`` and if you change the path of this directory then edit the file ``/etc/default/touchui`` with the new path.
     
@@ -73,3 +85,22 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
     - [Calibration](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Troubleshooting#calibration)
     - [Inverted Axis](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Troubleshooting#inverted-touch-yx-axis)
     - [Webcam image not working](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Troubleshooting#webcam-image-not-working)
+
+-------
+## Upgrading your kernel:
+
+1. Run:  
+   ```
+   sudo apt-get upgrade
+   sudo apt-get install rpi-update
+   ```
+
+2. Run:  
+   ```
+   sudo rpi-update
+   ```
+
+3. Reboot:  
+   ```
+   sudo reboot
+   ```
