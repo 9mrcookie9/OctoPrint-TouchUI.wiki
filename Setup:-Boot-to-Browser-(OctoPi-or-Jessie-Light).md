@@ -2,6 +2,11 @@
 Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Jessie-Full)) for Jessie Full.
 
 -------
+
+Before starting with this guide, make sure you've installed OctoPrint and installed TouchUI from the 'Plugins Manager'.
+
+-------
+
 1. Make sure you've [expanded your file system](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
 
 1. Make sure you've your touchscreen working by installing the required drivers.
