@@ -3,6 +3,10 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
 
 -------
 
+Before starting with this guide, make sure you've installed OctoPrint and installed TouchUI from the 'Plugins Manager'.
+
+-------
+
 - [Fresh install](#fresh-install) 
 - [Upgrade from Iceweasel](#upgrade-from-iceweasel)
 
