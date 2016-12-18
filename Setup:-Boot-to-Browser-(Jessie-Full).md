@@ -66,14 +66,19 @@ Before starting with this guide, make sure you've installed OctoPrint and instal
     - [Inverted Axis](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Troubleshooting#inverted-touch-yx-axis)
     - [Webcam image not working](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Troubleshooting#webcam-image-not-working)
 
+-------
 ## Upgrade from Iceweasel / KWEB
-1. [Install Chromium](https://www.raspberrypi.org/forums/viewtopic.php?t=121195)
+1. Install Chromium
+
+   ````
+   sudo apt-get install chromium-browser
+   ````
 1. Remove the old autostart files:
 
    ````
    rm -rf ~/OctoPrint-TouchUI-autostart/
    ````
-1. Continue on to [Fresh install](#fresh-install) and skip to step 6.
+1. Continue on to [Fresh install](#fresh-install) and skip to step 5.
 
 -------
 ## Upgrading your kernel:
