@@ -23,29 +23,30 @@ X11 is using the wrong framebuffer for displaying TouchUI.
 1. Run  ``sudo chmod +x /etc/X11/xorg.conf.d/99-fbdev.conf``
 1. Reboot
 
-## ~~Calibration~~
-1. ~~Stop TouchUI with ``sudo service touchui stop``~~
-2. ~~Run ``curl -sLS https://apt.adafruit.com/add | sudo bash``~~
-3. ~~Run ``sudo apt-get install -y xinput-calibrator``~~
-4. ~~Run ``FRAMEBUFFER=/dev/fb1 & DISPLAY=:0.0 xinput_calibrator``~~
-5. ~~Follow the calibration steps~~
-6. ~~After you completed step 6, pay attention to your command line, because it will show a wall of text with at the bottom instructions, please copy ``Section`` until ``Endsection`` and follow step 7~~
-7. ~~Run ``sudo nano /etc/X11/xorg.conf.d/99-calibration.conf`` and replace the file with the copied ``Section`` code from step 6.~~
-8. ~~Save (CTR-O, Enter, CTR-X)~~
-9. ~~Reboot~~
+## Calibration
+1. Stop TouchUI with ``sudo service touchui stop``
+2. Run ``curl -sLS https://apt.adafruit.com/add | sudo bash``
+3. Run ``sudo apt-get install -y xinput-calibrator``
+4. Run ``sudo xinit ~/TouchUI-autostart/calibration.xinit``*
+5. Follow the calibration steps
+6. After you completed step 6, pay attention to your command line, because it will show a wall of text with at the bottom instructions, please copy ``Section`` until ``Endsection`` and follow step 7
+7. Run ``sudo nano /etc/X11/xorg.conf.d/99-calibration.conf`` and replace the file with the copied ``Section`` code from step 6.
+8. Save (CTR-O, Enter, CTR-X)
+9. Reboot
 
+_*_ if the file does not exist, [update your bootloader!](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Update-your-bootloader).
 
-## ~~Inverted touch Y/X axis~~
-1. ~~Make sure you followed the [Calibration](#calibration) part first!~~
-2. ~~Edit the calibration file you made ``sudo nano /etc/X11/xorg.conf.d/99-calibration.conf``~~
-3. ~~Add the following line before the ``EndSection`` that you copied from the calibration:~~
+## Inverted touch Y/X axis
+1. Make sure you followed the [Calibration](#calibration) part first!
+2. Edit the calibration file you made ``sudo nano /etc/X11/xorg.conf.d/99-calibration.conf``
+3. Add the following line before the ``EndSection`` that you copied from the calibration:
 
-    ~~For inverting horizontal axis~~
+    For inverting horizontal axis
     ````
     Option "InvertX" "true"
     ````
 
-    ~~For inverting vertical axis~~
+    For inverting vertical axis
     ````
     Option "InvertY" "true"
     ````
