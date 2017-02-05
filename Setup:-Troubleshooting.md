@@ -30,9 +30,10 @@ X11 is using the wrong framebuffer for displaying TouchUI.
 4. Run ``sudo xinit ~/TouchUI-autostart/calibration.xinit``*
 5. Follow the calibration steps
 6. After you completed step 6, pay attention to your command line, because it will show a wall of text with at the bottom instructions, please copy ``Section`` until ``Endsection`` and follow step 7
-7. Run ``sudo nano /etc/X11/xorg.conf.d/99-calibration.conf`` and replace the file with the copied ``Section`` code from step 6.
-8. Save (CTR-O, Enter, CTR-X)
-9. Reboot
+7. Exit by pressing CTR-C
+8. Run ``sudo nano /etc/X11/xorg.conf.d/99-calibration.conf`` and replace the file with the copied ``Section`` code from step 6.
+9. Save (CTR-O, Enter, CTR-X)
+10. Reboot
 
 _*_ if the file does not exist, [update your bootloader!](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Update-your-bootloader).
 
