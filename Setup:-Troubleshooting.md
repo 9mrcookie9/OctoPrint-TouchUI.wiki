@@ -23,19 +23,17 @@ X11 is using the wrong framebuffer for displaying TouchUI.
 1. Run  ``sudo chmod +x /etc/X11/xorg.conf.d/99-fbdev.conf``
 1. Reboot
 
-## Calibration
-1. Stop TouchUI with ``sudo service touchui stop``
-2. Run ``curl -sLS https://apt.adafruit.com/add | sudo bash``
-3. Run ``sudo apt-get install -y xinput-calibrator``
-4. Run ``sudo xinit ~/TouchUI-autostart/calibration.xinit``*
-5. Follow the calibration steps
-6. After you completed step 6, pay attention to your command line, because it will show a wall of text with at the bottom instructions, please copy ``Section`` until ``Endsection`` and follow step 7
-7. Exit by pressing CTR-C
-8. Run ``sudo nano /etc/X11/xorg.conf.d/99-calibration.conf`` and replace the file with the copied ``Section`` code from step 6.
-9. Save (CTR-O, Enter, CTR-X)
-10. Reboot
-
 _*_ if the file does not exist, [update your bootloader!](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Update-your-bootloader).
+
+## Calibration
+1. [Update your bootloader!](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Update-your-bootloader).
+1. Read https://wiki.ubuntu.com/X/InputCoordinateTransformation
+1. Create a new file ```touch ~/TouchUI-autostart/calibration.sh```
+1. Edit the new file ```nano ~/TouchUI-autostart/calibration.sh```
+1. Copy ```su $TOUCHUI_USER -c "xinput set-prop 'YOUR DEVICE NAME' 'Coordinate Transformation Matrix' 0 1 0 -1 0 1 0 0 1"```
+1. Replace 'YOUR DEVICE NAME' and the coordinates with the instructions from the ubuntu wiki.
+1. Save & Exit (CTR-O, ENTER, CTR-X)
+1. Reboot
 
 ## Inverted touch Y/X axis
 1. Make sure you followed the [Calibration](#calibration) part first!
@@ -60,3 +58,16 @@ _*_ if the file does not exist, [update your bootloader!](https://github.com/Bil
 
    1. If that didn't work, then try ``http://pi-ip-adrress:8080/webcam/?action=snapshot``  
       In that case, SnapStream should work straight out of the box
+
+
+## Calibration (OLD METHOD / NOT WORKING WITH LATEST JESSIE BUILDS!)
+1. Stop TouchUI with ``sudo service touchui stop``
+2. Run ``curl -sLS https://apt.adafruit.com/add | sudo bash``
+3. Run ``sudo apt-get install -y xinput-calibrator``
+4. Run ``sudo xinit ~/TouchUI-autostart/calibration.xinit``*
+5. Follow the calibration steps
+6. After you completed step 6, pay attention to your command line, because it will show a wall of text with at the bottom instructions, please copy ``Section`` until ``Endsection`` and follow step 7
+7. Exit by pressing CTR-C
+8. Run ``sudo nano /etc/X11/xorg.conf.d/99-calibration.conf`` and replace the file with the copied ``Section`` code from step 6.
+9. Save (CTR-O, Enter, CTR-X)
+10. Reboot
