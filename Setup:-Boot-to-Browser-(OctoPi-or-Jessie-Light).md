@@ -1,6 +1,8 @@
 #### This is a guide for Jessie Lite or OctoPi (0.13 and higher)
 Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Jessie-Full)) for Jessie Full.
 
+# There is currently an issue with the Official Raspberry Pi Touchscreen device. This guide will be updated, for more information about the issue see [issues/98](https://github.com/BillyBlaze/OctoPrint-TouchUI/issues/98)
+
 -------
 
 Before starting with this guide, make sure you've installed OctoPrint and installed TouchUI from the 'Plugins Manager'.
