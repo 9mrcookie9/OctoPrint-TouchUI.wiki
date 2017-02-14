@@ -20,7 +20,7 @@ Before starting with this guide, make sure you've installed OctoPrint and instal
 
 1. Install all required packages:
     ````
-    sudo apt-get install --no-install-recommends xinit xserver-xorg xserver-xorg-video-fbdev x11-xserver-utils matchbox unclutter chromium-browser
+    sudo apt-get install --no-install-recommends xinit xinput xserver-xorg xserver-xorg-video-fbdev x11-xserver-utils matchbox unclutter chromium-browser
     ````
 
 1. Register your touchscreen to X11 by creating a new config:
