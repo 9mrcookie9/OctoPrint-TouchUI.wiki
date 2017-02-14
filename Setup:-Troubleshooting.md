@@ -26,6 +26,7 @@ X11 is using the wrong framebuffer for displaying TouchUI.
 ## Calibration
 1. [Update your bootloader!](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Update-your-bootloader).
 1. Read the instructions from https://wiki.ubuntu.com/X/InputCoordinateTransformation
+3. Run ``sudo apt-get install xinput``
 1. To get your device name run ```FRAMEBUFFER=/dev/fb1 & DISPLAY=:0.0 xinput list```  
    _use ```/dev/fb0``` if you're using HDMI or the Official RPI display_
 1. Create a new file ```touch ~/TouchUI-autostart/calibration.sh```
