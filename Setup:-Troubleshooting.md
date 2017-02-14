@@ -23,19 +23,6 @@ X11 is using the wrong framebuffer for displaying TouchUI.
 1. Run  ``sudo chmod +x /etc/X11/xorg.conf.d/99-fbdev.conf``
 1. Reboot
 
-## Calibration
-1. [Update your bootloader!](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Update-your-bootloader).
-1. Read the instructions from https://wiki.ubuntu.com/X/InputCoordinateTransformation
-3. Run ``sudo apt-get install xinput``
-1. To get your device name run ```FRAMEBUFFER=/dev/fb1 & DISPLAY=:0.0 xinput list```  
-   _use ```/dev/fb0``` if you're using HDMI or the Official RPI display_
-1. Create a new file ```touch ~/TouchUI-autostart/calibration.sh```
-1. Edit the new file ```nano ~/TouchUI-autostart/calibration.sh```
-1. Copy ```su $TOUCHUI_USER -c "xinput set-prop 'YOUR DEVICE NAME' 'Coordinate Transformation Matrix' 0 1 0 -1 0 1 0 0 1"```
-1. Replace 'YOUR DEVICE NAME' and the coordinates with the instructions from the ubuntu wiki.
-1. Save & Exit (CTR-O, ENTER, CTR-X)
-1. Reboot
-
 ## Inverted touch Y/X axis
 1. Make sure you followed the [Calibration](#calibration) part first!
 2. Edit the calibration file you made ``sudo nano /etc/X11/xorg.conf.d/99-calibration.conf``
@@ -61,7 +48,10 @@ X11 is using the wrong framebuffer for displaying TouchUI.
       In that case, SnapStream should work straight out of the box
 
 
-## Calibration (OLD METHOD / NOT WORKING WITH LATEST JESSIE BUILDS!)
+## Calibration
+Please consult your touchscreen maker for better details
+
+## Calibration touch location
 1. Stop TouchUI with ``sudo service touchui stop``
 2. Run ``curl -sLS https://apt.adafruit.com/add | sudo bash``
 3. Run ``sudo apt-get install -y xinput-calibrator``
@@ -74,3 +64,17 @@ X11 is using the wrong framebuffer for displaying TouchUI.
 10. Reboot
 
 _*_ if the file does not exist, [update your bootloader!](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Update-your-bootloader).
+
+
+## Calibration rotate touchscreen
+1. [Update your bootloader!](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Update-your-bootloader).
+1. Read the instructions from https://wiki.ubuntu.com/X/InputCoordinateTransformation
+3. Run ``sudo apt-get install xinput``
+1. To get your device name run ```FRAMEBUFFER=/dev/fb1 & DISPLAY=:0.0 xinput list```  
+   _use ```/dev/fb0``` if you're using HDMI or the Official RPI display_
+1. Create a new file ```touch ~/TouchUI-autostart/calibration.sh```
+1. Edit the new file ```nano ~/TouchUI-autostart/calibration.sh```
+1. Copy ```su $TOUCHUI_USER -c "xinput set-prop 'YOUR DEVICE NAME' 'Coordinate Transformation Matrix' 0 1 0 -1 0 1 0 0 1"```
+1. Replace 'YOUR DEVICE NAME' and the coordinates with the instructions from the ubuntu wiki.
+1. Save & Exit (CTR-O, ENTER, CTR-X)
+1. Reboot
