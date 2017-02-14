@@ -23,8 +23,6 @@ X11 is using the wrong framebuffer for displaying TouchUI.
 1. Run  ``sudo chmod +x /etc/X11/xorg.conf.d/99-fbdev.conf``
 1. Reboot
 
-_*_ if the file does not exist, [update your bootloader!](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Update-your-bootloader).
-
 ## Calibration
 1. [Update your bootloader!](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Update-your-bootloader).
 1. Read the instructions from https://wiki.ubuntu.com/X/InputCoordinateTransformation
@@ -73,3 +71,5 @@ _*_ if the file does not exist, [update your bootloader!](https://github.com/Bil
 8. Run ``sudo nano /etc/X11/xorg.conf.d/99-calibration.conf`` and replace the file with the copied ``Section`` code from step 6.
 9. Save (CTR-O, Enter, CTR-X)
 10. Reboot
+
+_*_ if the file does not exist, [update your bootloader!](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Update-your-bootloader).
