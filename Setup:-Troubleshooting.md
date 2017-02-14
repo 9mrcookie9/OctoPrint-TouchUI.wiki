@@ -49,7 +49,8 @@ X11 is using the wrong framebuffer for displaying TouchUI.
 
 
 ## Calibration
-Please consult your touchscreen maker for better details
+Please consult your touchscreen maker for better details.
+These steps below work on a Waveshare 3.5
 
 ## Calibration touch location
 1. Stop TouchUI with ``sudo service touchui stop``
