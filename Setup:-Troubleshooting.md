@@ -42,10 +42,10 @@ X11 is using the wrong framebuffer for displaying TouchUI.
 1. Download and install the plugin [SnapStream](http://plugins.octoprint.org/plugins/snapstream/) (also available in the plugin manager)
 1. Configurate the settings:
    1. Open a browser and type ``http://pi-ip-adrress:8080/?action=snapshot``.  
-      If this works, then replace ``/webcam/?action=snapshot`` with ``/?action=snapshot`` and save
+      If this works, then replace ``/webcam/?action=snapshot`` with ``http://pi-ip-adrress:8080/?action=snapshot`` and save
 
    1. If that didn't work, then try ``http://pi-ip-adrress:8080/webcam/?action=snapshot``  
-      In that case, SnapStream should work straight out of the box
+      If this works, then replace ``/webcam/?action=snapshot`` with ``http://pi-ip-adrress:8080/webcam/?action=snapshot`` and save
 
 
 ## Calibration
