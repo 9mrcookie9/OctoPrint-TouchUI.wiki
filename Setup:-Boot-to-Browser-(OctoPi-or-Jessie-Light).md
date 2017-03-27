@@ -7,7 +7,7 @@ Before starting with this guide, make sure you've installed OctoPrint and instal
 
 -------
 
-1. Make sure you've [expanded your file system](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
+1. Make sure you've [expanded your file system](https://www.raspberrypi.org/documentation/configuration/raspi-config.md). **Note:** If you are using OctoPi, that has already been taken care of automatically on first boot, no need to do it manually.
 
 1. Make sure you've your touchscreen working by installing the required drivers.
 
