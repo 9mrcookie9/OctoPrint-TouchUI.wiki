@@ -10,7 +10,7 @@ TouchUI will automatically load itself when it has detected an device with a bro
 1. **Enable customization.**  
 In v0.3.0 you're free to customize the layout of TouchUI, you can pick a new color with the colorpicker, but you can also include your own LESS file, where you can overwrite the variables used in the LESS files of TouchUI.
 
-##User settings:
+## User settings:
 _All user settings are stored client side in a cookie and will only affect that client._
 
 1. **Toggle TouchUI**  
