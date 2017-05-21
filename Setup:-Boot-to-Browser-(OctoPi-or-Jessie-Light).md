@@ -73,7 +73,7 @@ Before starting with this guide, make sure you've installed OctoPrint and instal
    chromium-browser
    ````
 
-   - If you get the following error, you need to upgrade your kernel to the latest version, [follow these extra steps](#upgrading-kernel).
+   - If you get the following error, you need to upgrade your kernel to the latest version, [follow these extra steps](#upgrading-your-kernel).
       ````
       /usr/lib/chromium-browser/chromium-browser: symbol lookup error: /usr/lib/chromium-browser/chromium-browser: undefined symbol: mmal_vc_init_fd
       ````
