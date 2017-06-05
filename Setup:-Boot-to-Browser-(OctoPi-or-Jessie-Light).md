@@ -37,6 +37,7 @@ Before starting with this guide, make sure you've installed OctoPrint and instal
        EndSection
        ````
 
+
     - Otherwise, paste the following code:
 
        ````
@@ -48,6 +49,8 @@ Before starting with this guide, make sure you've installed OctoPrint and instal
        ````
 
    Save and exit (`CTR-O`, `enter` and `CTR-X`)
+
+     _note you can check the touchscreen mount name through_ `ls  /dev | grep fb`. Ensure this matches what you add in `99-fbdev.conf`
 
 1. Allow X11 to run as anybody by running the following command:
 
@@ -78,10 +81,16 @@ Before starting with this guide, make sure you've installed OctoPrint and instal
       /usr/lib/chromium-browser/chromium-browser: symbol lookup error: /usr/lib/chromium-browser/chromium-browser: undefined symbol: mmal_vc_init_fd
       ````
 
-   - If you get the following error, you can proceed to step 10:  
-      ````
-      [..] Gtk: cannot open display:
-      ````
+   - The errors below are ok. So if you see these you can proceed to step 10:  
+      ```
+     /usr/bin/chromium-browser: line 138: lsb_release: command not found 
+     /usr/bin/chromium-browser: line 139: lsb_release: command not found
+     bootstrap_helper: /usr/lib/chromium-browser/nacl_helper: Cannot open ELF file!  errno=2
+     [1:1:0605/122948.230046:ERROR:nacl_fork_delegate_linux.cc(315)] Bad NaCl helper startup ack (0 bytes)
+     [3904:3904:0605/122948.236249:ERROR:browser_main_loop.cc(495)] Failed to put Xlib into threaded mode.
+     [3904:3904:0605/122948.244840:ERROR:browser_main_loop.cc(272)] Gtk: cannot open display:
+
+      ```
 
 1. Reboot
   - Do __not__ remove the directory ``~/TouchUI-autostart`` and if you change the path of this directory then edit the file ``/etc/default/touchui`` with the new path.
