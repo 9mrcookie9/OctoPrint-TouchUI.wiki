@@ -47,6 +47,12 @@ X11 is using the wrong framebuffer for displaying TouchUI.
    1. If that didn't work, then try ``http://pi-ip-adrress:8080/webcam/?action=snapshot``  
       If this works, then replace ``/webcam/?action=snapshot`` with ``http://pi-ip-adrress:8080/webcam/?action=snapshot`` and save
 
+## Disabling screensaver
+1. Make sure your [bootloader is updated](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Update-your-bootloader).
+2. Edit TouchUI default file: ```sudo nano /etc/default/touchui``` 
+3. Add or change the variable ```DISABLE_SCREENSAVER=false``` to ```DISABLE_SCREENSAVER=true```
+4. Save (CTR-O, Enter, CTR-X)
+5. Restart TouchUI ```sudo service touchui restart```
 
 ## Calibration
 Please consult your touchscreen maker for better details.
