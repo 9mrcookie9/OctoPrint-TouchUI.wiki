@@ -23,7 +23,8 @@ Before starting with this guide, make sure you've installed OctoPrint and instal
    sudo apt-get install matchbox xinit x11-xserver-utils unclutter chromium-browser
    ````
 
-1. Allow X11 to run as anybody by running the following command:
+1. Allow X11 to run as anybody by running the following command:  
+   **Ignore this step if it fails**  
 
    ````
    sudo sed -i 's/allowed_users=console/allowed_users=anybody/' /etc/X11/Xwrapper.config
