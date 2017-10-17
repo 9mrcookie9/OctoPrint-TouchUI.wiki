@@ -35,6 +35,10 @@ _This defines the main background color used inside the content of tabs_
 ``default: @light-color``  
 _This defines the main text color used inside the content of tabs_
 
+1. **@main-font-size** (new in 0.3.9)  
+``default: 16``  
+_This defines the main font size_
+
 ## Gutter properties
 1. **@main-gutter**  
 ``default: 30px``  
