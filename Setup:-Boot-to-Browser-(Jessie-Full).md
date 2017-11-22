@@ -11,6 +11,7 @@ Before starting with this guide, make sure you've installed OctoPrint and instal
 - [Upgrade from Iceweasel](#upgrade-from-iceweasel)
 
 ## Fresh install
+1. [Make sure you've expanded your file system](https://www.raspberrypi.org/documentation/configuration/raspi-config.md).
 1. [Make sure you boot to the command line](https://www.raspberrypi.org/documentation/configuration/raspi-config.md)
 1. Make sure you're up-to-date with packages:
 
