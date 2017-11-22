@@ -39,7 +39,8 @@ X11 is using the wrong framebuffer for displaying TouchUI.
     ````
 
 ## Webcam image not working
-Configurate the webcam settings as followed:
+Configurate the webcam settings as followed:  
+_if you're using OctoPi you could also use `octopi.local`_
 1. Open a browser and type ``http://<pi-ip-address>:8080/webcam/?action=snapshot``.  
    If this works, then replace ``/webcam/?action=snapshot`` with ``http://<pi-ip-address>:8080/webcam/?action=snapshot`` and save
 
