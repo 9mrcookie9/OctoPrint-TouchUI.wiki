@@ -54,7 +54,7 @@ Before starting with this guide, make sure you've installed OctoPrint and instal
       /usr/lib/chromium-browser/chromium-browser: symbol lookup error: /usr/lib/chromium-browser/chromium-browser: undefined symbol: mmal_vc_init_fd
       ````
 
-   - If you get the following error, you can proceed to step 8:  
+   - If you get the following error, you can proceed to step 9:  
       ````
       [..] Gtk: cannot open display:
       ````
