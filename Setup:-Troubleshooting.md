@@ -64,7 +64,7 @@ These steps below work on a Waveshare 3.5
 3. Run ``sudo apt-get install -y xinput-calibrator``
 4. Run ``sudo xinit ~/TouchUI-autostart/calibration.xinit``*
 5. Follow the calibration steps
-6. After you completed step 6, pay attention to your command line, because it will show a wall of text with at the bottom instructions, please copy ``Section`` until ``Endsection`` and follow step 7
+6. After you completed step 6, pay attention to your command line, because it will show a wall of text with at the bottom instructions, copy ``Section`` to ``Endsection``
 7. Exit by pressing CTR-C
 8. Run ``sudo nano /etc/X11/xorg.conf.d/99-calibration.conf`` and replace the file with the copied ``Section`` code from step 6.
 9. Save (CTR-O, Enter, CTR-X)
