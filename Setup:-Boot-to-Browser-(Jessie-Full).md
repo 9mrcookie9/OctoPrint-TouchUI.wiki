@@ -3,12 +3,10 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
 
 -------
 
-Before starting with this guide, make sure you've installed OctoPrint and installed TouchUI from the 'Plugins Manager'.
+#### It's not recommended to use a Raspberry Pi Zero with OctoPrint and TouchUI. The Raspberry Pi Zero is only recommended for running OctoPrint. Attaching third-party equipment (e.g. camera or touchscreen) can result in failing prints or slow performance.
+#### Before starting with this guide, make sure you've installed OctoPrint and installed TouchUI from the 'Plugins Manager'.
 
 -------
-
-- [Fresh install](#fresh-install) 
-- [Upgrade from Iceweasel](#upgrade-from-iceweasel)
 
 ## Fresh install
 1. [Make sure you've expanded your file system](https://www.raspberrypi.org/documentation/configuration/raspi-config.md).
