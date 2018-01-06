@@ -3,7 +3,7 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
 
 -------
 
-#### It's not recommended to use a Raspberry Pi Zero with OctoPrint and a touchscreen. The Raspberry Pi Zero is only recommended for running OctoPrint. Attaching third-party equipment (e.g. camera or touchscreen) can result in failing prints or slow performance.
+#### It's not recommended to use a single-core Raspberry Pi with OctoPrint and a touchscreen. The single-core processor is only recommended for running OctoPrint. Attaching third-party equipment (e.g. camera or touchscreen) can result in failing prints or slow performance.
 #### Before starting with this guide, make sure you've installed OctoPrint and installed TouchUI from the 'Plugins Manager'.
 
 -------
