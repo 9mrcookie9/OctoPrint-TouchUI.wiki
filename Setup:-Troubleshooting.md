@@ -61,7 +61,7 @@ These steps below work on a Waveshare 3.5
 ## Calibration touch location
 1. Stop TouchUI with ``sudo service touchui stop``
 2. Run ``sudo apt-get install -y xinput-calibrator``
-3. Run ``sudo xinit ~/TouchUI-autostart/calibration.xinit``*
+3. Run ``sudo xinit ~/TouchUI-autostart/helpers/calibration.xinit``*
 4. Follow the calibration steps
 5. After you completed step 4, pay attention to your command line, because it will show a wall of text with at the bottom instructions, copy ``Section`` to ``Endsection``
 6. Exit by pressing CTR-C
