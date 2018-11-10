@@ -84,3 +84,20 @@ _*_ if the file does not exist, [update your bootloader!](https://github.com/Bil
 1. Replace 'YOUR DEVICE NAME' and the coordinates with the instructions from the ubuntu wiki.
 1. Save & Exit (CTR-O, ENTER, CTR-X)
 1. Reboot
+
+
+## Upgrading your kernel:
+__Upgrading your kernel can result in unexpected behaviors, if your kernel was installed by the touchscreen manufacturer then try to install the latest version from your manufacturer__
+1. Run:  
+   ```
+   sudo apt-get upgrade
+   sudo apt-get install rpi-update
+   ```
+1. Run:  
+   ```
+   sudo rpi-update
+   ```
+1. Reboot:  
+   ```
+   sudo reboot
+   ```
