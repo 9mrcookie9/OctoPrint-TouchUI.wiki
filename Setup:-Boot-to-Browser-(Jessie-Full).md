@@ -47,7 +47,7 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
    chromium-browser
    ````
 
-   - If you get the following error, you need to upgrade your kernel to the latest version, [follow these extra steps](#upgrading-your-kernel).
+   - If you get the following error, you need to upgrade your kernel to the latest version, [follow these extra steps](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Troubleshooting#upgrading-your-kernel).
       ````
       /usr/lib/chromium-browser/chromium-browser: symbol lookup error: /usr/lib/chromium-browser/chromium-browser: undefined symbol: mmal_vc_init_fd
       ````
@@ -79,22 +79,3 @@ Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-
    rm -rf ~/OctoPrint-TouchUI-autostart/
    ````
 1. Continue on to [Fresh install](#fresh-install) and skip to step 5.
-
--------
-## Upgrading your kernel:
-
-1. Run:  
-   ```
-   sudo apt-get upgrade
-   sudo apt-get install rpi-update
-   ```
-
-2. Run:  
-   ```
-   sudo rpi-update
-   ```
-
-3. Reboot:  
-   ```
-   sudo reboot
-   ```
