@@ -1,5 +1,6 @@
-# WORK IN PROGRESS
-Tested: Stretch, Jessie and OctoPI
+__WORK IN PROGRESS__  
+Tested on: Stretch, Jessie and OctoPI  
+[Feedback wanted!](https://github.com/BillyBlaze/OctoPrint-TouchUI/issues/254)
 
 -------
 #### It's not recommended to use a single-core Raspberry Pi with OctoPrint and a touchscreen. The single-core processor is only recommended for running OctoPrint. Attaching third-party equipment (e.g. camera or touchscreen) can result in failing prints or slow performance.
