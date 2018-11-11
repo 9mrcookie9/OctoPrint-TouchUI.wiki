@@ -1,4 +1,4 @@
-# WORK IN PROGRESS - NOT A FUNCTIONAL GUIDE YET!
+# WORK IN PROGRESS
 Tested: Stretch, Jessie and OctoPI
 
 -------
@@ -12,6 +12,11 @@ Tested: Stretch, Jessie and OctoPI
 1. Get the TouchUI boot files + install scripts:
    ````
    git clone https://github.com/BillyBlaze/OctoPrint-TouchUI-autostart.git ~/TouchUI-autostart/
+   ````
+
+1. Checkout maintenance branch (TEMPORARY)
+   ````
+   git checkout maintenance 
    ````
 
 1. Run the install helper
