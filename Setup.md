@@ -1,3 +1,5 @@
+# HELP WANTED! READ THIS [ISSUE](https://github.com/BillyBlaze/OctoPrint-TouchUI/issues/254) FOR MORE!
+
 ## Touchscreen Setup
 The chromium browser gives the best interaction with TouchUI and is therefor the recommended browser. Both methods are tested on a Rapsberry Pi 2 and 3.
 
