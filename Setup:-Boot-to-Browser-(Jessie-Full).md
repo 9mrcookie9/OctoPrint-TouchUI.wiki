@@ -1,3 +1,5 @@
+# HELP WANTED! READ THIS [ISSUE](https://github.com/BillyBlaze/OctoPrint-TouchUI/issues/254) FOR MORE!
+
 #### This is a guide for Debian Jessie
 Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(OctoPi-or-Jessie-Light)) for OctoPi or Jessie Light.
 
