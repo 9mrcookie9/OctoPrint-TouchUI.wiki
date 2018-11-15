@@ -17,6 +17,7 @@ Tested on: Stretch, Jessie and OctoPI
 
 1. Checkout maintenance branch (TEMPORARY)
    ````
+   cd ~/TouchUI-autostart/
    git checkout maintenance 
    ````
 
