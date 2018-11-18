@@ -11,12 +11,6 @@
    git clone https://github.com/BillyBlaze/OctoPrint-TouchUI-autostart.git ~/TouchUI-autostart/
    ````
 
-1. Checkout maintenance branch (TEMPORARY)
-   ````
-   cd ~/TouchUI-autostart/
-   git checkout maintenance 
-   ````
-
 1. Run the install helper
    ````
    sudo ~/TouchUI-autostart/helpers/install
