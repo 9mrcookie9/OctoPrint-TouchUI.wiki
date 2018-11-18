@@ -1,3 +1,4 @@
+## DEPRECATED
 #### This is a guide for Jessie Lite or OctoPi (0.13 and higher)
 Follow [this guide](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Boot-to-Browser-(Jessie-Full)) for Jessie Full.
 
