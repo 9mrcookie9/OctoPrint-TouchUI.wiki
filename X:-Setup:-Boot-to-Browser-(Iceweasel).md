@@ -1,4 +1,4 @@
-# DEPRECATED
+## DEPRECATED
 
 _This will boot your Pi instantly to a browser without any other nonsense_
 
