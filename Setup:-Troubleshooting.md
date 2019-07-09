@@ -4,7 +4,7 @@ This indicates your driver is not working, please consult your touchscreen maker
 ## Boots to Blackscreen
 X11 is using the wrong framebuffer for displaying TouchUI.
 
-1. Run ``sudo nano /etc/X11/xorg.conf.d/99-fbdev.conf``  
+1. Run ``sudo nano /usr/share/X11/xorg.conf.d/99-fbdev.conf``  
    _if file/path does not exist then create it_
 
 1. Find the following code:  
