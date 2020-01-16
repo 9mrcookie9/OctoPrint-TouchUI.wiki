@@ -5,6 +5,7 @@
 1. Make sure you've installed OctoPrint and installed TouchUI from the 'Plugins Manager'.
 
 1. Make sure you've your touchscreen working by installing the required drivers.
+   - For 3.5" TFT displays have a look at https://www.elecrow.com/wiki/index.php?title=3.5_Inch_480x320_TFT_Display_with_Touch_Screen_for_Raspberry_Pi
 
 1. Get the TouchUI boot files + install scripts:
    ````
