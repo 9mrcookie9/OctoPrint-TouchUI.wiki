@@ -70,6 +70,7 @@ These steps below work on a Waveshare 3.5
 9. Reboot **
 
 _*_ if the file does not exist, [update your bootloader!](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Update-your-bootloader).
+
 _**_ if your changes to the file 99-calibration.conf seems to be ignored, you might be victim to the problem explained [here](https://raspberrypi.stackexchange.com/questions/61053/tft-lcd-3-5-display-with-inverted-axis/79049#79049)
 
 
