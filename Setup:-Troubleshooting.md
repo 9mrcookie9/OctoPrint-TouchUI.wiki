@@ -61,15 +61,16 @@ These steps below work on a Waveshare 3.5
 ## Calibration touch location
 1. Stop TouchUI with ``sudo service touchui stop``
 2. Run ``sudo apt-get install -y xinput-calibrator``
-3. Run ``sudo xinit ~/TouchUI-autostart/helpers/calibration.xinit``*
+3. Run ``sudo xinit ~/TouchUI-autostart/helpers/calibration.xinit`` *
 4. Follow the calibration steps
 5. After you completed step 4, pay attention to your command line, because it will show a wall of text with at the bottom instructions, copy ``Section`` to ``Endsection``
 6. Exit by pressing CTR-C
 7. Run ``sudo nano /usr/share/X11/xorg.conf.d/99-calibration.conf`` and replace the file with the copied ``Section`` code from step 5.
 8. Save (CTR-O, Enter, CTR-X)
-9. Reboot
+9. Reboot **
 
 _*_ if the file does not exist, [update your bootloader!](https://github.com/BillyBlaze/OctoPrint-TouchUI/wiki/Setup:-Update-your-bootloader).
+_**_ if your changes to the file 99-calibration.conf seems to be ignored, you might be victim to the problem explained [here](https://raspberrypi.stackexchange.com/questions/61053/tft-lcd-3-5-display-with-inverted-axis/79049#79049)
 
 
 ## Calibration rotate touchscreen
