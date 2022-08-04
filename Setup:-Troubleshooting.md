@@ -20,7 +20,7 @@ X11 is using the wrong framebuffer for displaying TouchUI.
    _if found, replace ``/dev/fb1`` into ``/dev/fb0`` or ``/dev/fb0`` into ``/dev/fb1``_
 
 1. Save & Exit (CTR-O, ENTER, CTR-X)
-1. Run  ``sudo chmod +x /etc/X11/xorg.conf.d/99-fbdev.conf``
+1. Run  ``sudo chmod +x /usr/share/X11/xorg.conf.d/99-fbdev.conf``
 1. Reboot
 
 ## Inverted touch Y/X axis
